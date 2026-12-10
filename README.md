@@ -32,5 +32,3 @@ This project analyzes employee workforce data and identifies patterns related to
 ## Project File
 The Power BI dashboard (`.pbix`) is available in this repository.
 
-## Internship
-Completed as part of the TRAINLYZE Data Analytics Training & Internship Program.
